@@ -1,0 +1,6 @@
+2026-06-24 14:44:41,244 - AnalystAgent - INFO - Processing request: сделай блокнот...
+2026-06-24 14:44:45,331 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:44:45,332 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
+2026-06-24 14:44:58,004 - AnalystAgent - INFO - Processing request: сделай программу для ит специалистов...
+2026-06-24 14:45:02,104 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:45:02,104 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant

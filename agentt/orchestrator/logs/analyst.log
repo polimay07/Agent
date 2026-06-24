@@ -1,0 +1,24 @@
+2026-06-24 14:26:52,132 - AnalystAgent - INFO - Processing request: Создай веб-приложение для управления проектами с AI-аналитикой...
+2026-06-24 14:26:52,132 - AnalystAgent - ERROR - Prompt file not found: workspace\prompts\analyst.md
+2026-06-24 14:26:56,236 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:26:56,236 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
+2026-06-24 14:29:23,742 - AnalystAgent - INFO - Processing request: сделай блокнот для записей...
+2026-06-24 14:29:23,742 - AnalystAgent - ERROR - Prompt file not found: workspace\prompts\analyst.md
+2026-06-24 14:29:27,838 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:29:27,839 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
+2026-06-24 14:30:02,395 - AnalystAgent - INFO - Processing request: сделай калькулятор...
+2026-06-24 14:30:02,396 - AnalystAgent - ERROR - Prompt file not found: workspace\prompts\analyst.md
+2026-06-24 14:30:06,466 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:30:06,466 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
+2026-06-24 14:42:20,533 - AnalystAgent - INFO - Processing request: сделай блокнот для записей...
+2026-06-24 14:42:20,534 - AnalystAgent - ERROR - Prompt file not found: workspace\prompts\analyst.md
+2026-06-24 14:42:24,657 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:42:24,657 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
+2026-06-24 14:43:06,349 - AnalystAgent - INFO - Processing request: сделай тг бота по посещаемости...
+2026-06-24 14:43:06,350 - AnalystAgent - ERROR - Prompt file not found: workspace\prompts\analyst.md
+2026-06-24 14:43:10,469 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:43:10,471 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
+2026-06-24 14:43:26,593 - AnalystAgent - INFO - Processing request: сделай блокнот...
+2026-06-24 14:43:26,594 - AnalystAgent - ERROR - Prompt file not found: workspace\prompts\analyst.md
+2026-06-24 14:43:30,672 - AnalystAgent - ERROR - Network error: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение"))
+2026-06-24 14:43:30,673 - AnalystAgent - INFO - Successfully generated project plan for: AI Assistant
